@@ -93,4 +93,3 @@ python main.py
 ## Project Purpose
 This project is developed as an academic mini-project to demonstrate how Machine Learning and multi-agent workflows can support suspicious transaction detection and risk-based investigation.
 
-**Note:** This system is an academic prototype. Its predictions and risk scores require human review and should not be treated as confirmed financial crime findings.
